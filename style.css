@@ -1,0 +1,269 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100vw;
+    position: relative;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+}
+
+header img {
+    width: 100vw;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    opacity: 0.9; 
+}
+
+
+
+header h1 {
+    position: absolute;
+    left: 50%;
+    top: 25%;
+    transform: translateX(-50%); 
+    color: #fff;
+    text-shadow: 0 2px 8px rgba(41, 196, 235, 2); 
+    z-index: 1;                  
+    margin-top: 20px;
+    font-size: 2.5em;
+    font-weight: 700;
+}
+
+header .specialist {
+    position: absolute;
+    z-index: 1;            
+    left: 42%;
+    top: 45%;
+    font-weight: 300;
+    color: rgb(255, 255, 255);
+    text-shadow: 0 2px 8px rgba(41, 196, 235, 2); 
+}
+
+header h2 {
+    font-size: 1.5em;
+    font-weight: 300;
+    margin-bottom: 20px;
+    color: #ecf0f1;
+}
+
+
+nav {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+nav ul li {
+    display: flex;
+}
+
+nav ul li a {
+    color: #3498db;
+    text-decoration: none;
+    transition: color 0.3s ease;
+    padding: 5px 10px;
+}
+
+nav ul li a:hover {
+    color: rgb(41, 196, 235);
+    border-bottom: 2px solid rgb(41, 196, 235);
+}
+
+/* Main Content */
+main {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    flex: 1;
+}
+
+section {
+    padding: 30px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+}
+
+section h2 {
+    color: #2c3e50;
+    margin-bottom: 20px;
+    border-bottom: 3px solid #3498db;
+    padding-bottom: 10px;
+}
+
+section h4 {
+    color: #34495e;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+#about_me {
+    align-items: center;
+    text-align: center;
+}
+
+.my-pic {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 20px 0;
+    border: 5px solid #3498db;
+}
+
+#about_me p {
+    text-align: justify;
+    line-height: 1.8;
+    color: #555;
+    margin-top: 20px;
+}
+
+#work_experience,
+#skills {
+    display: flex;
+    flex-direction: column;
+}
+
+section ul {
+    margin-left: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+section ul li {
+    color: #555;
+}
+
+#projects {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#projects > div {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+.p1 {
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1 1 calc(33.333% - 20px);
+    min-width: 250px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.p1:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+}
+
+.p1 h4 {
+    color: #2c3e50;
+    margin: 0;
+}
+
+/* Contact Section */
+#contact {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#contact form {
+    width: 100%;
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+}
+
+#contact label {
+    margin-top: 15px;
+    color: #2c3e50;
+    font-weight: 600;
+}
+
+#contact input[type="text"],
+#contact input[type="email"],
+#contact textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-family: inherit;
+}
+
+#contact textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+#contact input[type="submit"] {
+    background-color: #3498db;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: background-color 0.3s ease;
+}
+
+#contact input[type="submit"]:hover {
+    background-color: #2980b9;
+}
+
+#contact p {
+    margin-top: 20px;
+    color: #555;
+}
+
+#contact a {
+    color: #3498db;
+}
+
+#contact a:hover {
+    text-decoration: underline;
+}
+
